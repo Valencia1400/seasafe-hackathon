@@ -1,6 +1,6 @@
 # AI-assisted engineering evidence
 
-AI contributed code, tests, documentation and visualization. A committed output is not proof that a human reviewed it or that hardware worked. Original prompts are retained where available; missing prompts are not reconstructed as historical facts.
+The team used AI assistants, mainly Claude, to help produce code, tests, documentation and visualization, and directed, tested and corrected that work. The entries below record where AI output was wrong and how a test or review caught it. A committed output is not proof that a human reviewed it or that hardware worked, so each entry states what was actually verified. Original prompts are retained where available; missing prompts are not reconstructed as historical facts.
 
 ## Historical verified record
 
